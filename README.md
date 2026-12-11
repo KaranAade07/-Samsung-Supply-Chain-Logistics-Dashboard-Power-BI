@@ -93,18 +93,20 @@ The dashboard provides a consolidated view of inventory, production, shipment pe
 <img width="503" height="286" alt="Home PAger" src="https://github.com/user-attachments/assets/df38e82f-49c4-4748-ad63-264c49ff1e27" />
 
 ### Overview Dashboard
-![Overview Dashboard](Screenshots/Overview.png)
+<img width="506" height="286" alt="Owerview page" src="https://github.com/user-attachments/assets/dc1520f9-213b-4ecc-9243-0424e97c3699" />
 
 ### Inventory & Production
-![Inventory Dashboard](Screenshots/Inventory_Production.png)
+<img width="505" height="287" alt="Inventtory and pro" src="https://github.com/user-attachments/assets/c91ae098-8a2e-4ebb-8143-e6fd4a3c5a96" />
 
 ### Shipment Dashboard
-![Shipment Dashboard](Screenshots/Shipment.png)
+<img width="506" height="286" alt="Shipment page" src="https://github.com/user-attachments/assets/d7f70cd3-743b-4df1-b8e5-d41618f69cf1" />
 
 ### Customer Dashboard
-![Customer Dashboard](Screenshots/Customer.png)
+<img width="508" height="287" alt="Customrt page" src="https://github.com/user-attachments/assets/7f1d0be0-bdc2-4017-92a6-f7d19db7a924" />
 
----
+### Supplier Dashboard
+<img width="509" height="284" alt="Supplier Page" src="https://github.com/user-attachments/assets/525e486c-8b00-4cc7-8254-454fddb4e4bc" />
+
 
 ## 📚 Key Learnings
 
@@ -116,8 +118,6 @@ Through this project, I strengthened my practical understanding of:
 - Developing interactive and user-friendly dashboards.
 - Translating business requirements into analytical reports.
 - Presenting complex business information through visualizations.
-
----
 
 ## 📁 Repository Structure
 
